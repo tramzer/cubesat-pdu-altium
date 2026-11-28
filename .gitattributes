@@ -1,0 +1,12 @@
+# Preserve release bytes so SHA256SUMS.txt also verifies GitHub checkouts.
+* -text
+*.SchDoc binary
+*.PcbDoc binary
+*.PcbLib binary
+*.SchLib binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.step -text
+*.hex -text
+*.drl -text

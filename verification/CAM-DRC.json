@@ -1,0 +1,851 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-27T23:15:06+0800",
+    "kicad_version": "9.0.7",
+    "schematic_parity": [],
+    "source": "PDU-A.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 135.5011,
+                        "y": 98.0036
+                    },
+                    "uuid": "05f0b84c-8baa-4d90-b489-52ea1c6105eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 179.5011,
+                        "y": 119.5036
+                    },
+                    "uuid": "104b5adc-957e-4f2b-b086-ec54089eb860"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 142.5011,
+                        "y": 72.0036
+                    },
+                    "uuid": "15756ff9-65c8-4e2e-b24d-2a3584a65b43"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 146.0011,
+                        "y": 67.6036
+                    },
+                    "uuid": "2015d737-2680-4114-a8dd-7671e24319e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 158.0011,
+                        "y": 71.0036
+                    },
+                    "uuid": "22a2c437-e377-488a-8c3c-bf85244a0e37"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 121.5011,
+                        "y": 109.0036
+                    },
+                    "uuid": "233fce24-7a3a-4a3b-a072-a797f4c77f12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C25",
+                    "pos": {
+                        "x": 130.9011,
+                        "y": 111.5536
+                    },
+                    "uuid": "2bdb3473-492f-47b0-b14b-2907ff284ae5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 171.5011,
+                        "y": 71.0036
+                    },
+                    "uuid": "3a088c24-c31c-41fb-b7bc-c61eb2d18fde"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 157.0011,
+                        "y": 140.0036
+                    },
+                    "uuid": "3a6e0e40-89d0-4b05-a2ef-680acabefb70"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 154.0011,
+                        "y": 113.4536
+                    },
+                    "uuid": "3e33a401-2246-472d-89fe-b88ac040b870"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 151.0011,
+                        "y": 67.6036
+                    },
+                    "uuid": "45655461-2736-4453-9442-9e85916750c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 142.0011,
+                        "y": 88.0036
+                    },
+                    "uuid": "4c4a1525-356c-4635-a973-7ee0513b5b0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 165.5011,
+                        "y": 122.0036
+                    },
+                    "uuid": "56e7dca8-10e1-44b3-af7d-4d68e9a93907"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint RS1",
+                    "pos": {
+                        "x": 148.5011,
+                        "y": 71.0036
+                    },
+                    "uuid": "59828352-db25-47b4-85b7-861d2c39e60a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C24",
+                    "pos": {
+                        "x": 130.9011,
+                        "y": 106.4536
+                    },
+                    "uuid": "5b52e5b4-3bfe-4683-8dd7-e4d375960ebf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint RS2",
+                    "pos": {
+                        "x": 136.4011,
+                        "y": 88.0036
+                    },
+                    "uuid": "5bd10f4e-d550-486a-ace0-6f9852ebe701"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 165.5011,
+                        "y": 71.0036
+                    },
+                    "uuid": "5cf0d897-2960-4b25-b92f-5582bbbb9e01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 158.8011,
+                        "y": 98.0036
+                    },
+                    "uuid": "5ec3a40a-2c1a-4bdb-ba90-d24e2580c752"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 155.5011,
+                        "y": 77.5036
+                    },
+                    "uuid": "6115dad0-4c82-4d4d-b0a9-e9934bab683e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R36",
+                    "pos": {
+                        "x": 166.5011,
+                        "y": 134.0036
+                    },
+                    "uuid": "645c84ce-ba01-41aa-9bcf-2a46c9fbab98"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 149.5011,
+                        "y": 88.0036
+                    },
+                    "uuid": "6b4a3860-6b53-4adb-92ed-41fece67a8a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint Y1",
+                    "pos": {
+                        "x": 157.1011,
+                        "y": 125.0036
+                    },
+                    "uuid": "6b747972-24cd-481f-b15b-ee08b19a8e99"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 130.9011,
+                        "y": 85.4536
+                    },
+                    "uuid": "6dd66a2c-ff62-464a-b75b-7d675109900d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 146.0011,
+                        "y": 93.2036
+                    },
+                    "uuid": "718177e3-b800-41e9-b67f-672ddcf1785d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R31",
+                    "pos": {
+                        "x": 143.5011,
+                        "y": 98.0036
+                    },
+                    "uuid": "73d605af-e6ec-4e73-b5ee-ec87a4ba4d7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 135.3011,
+                        "y": 92.7036
+                    },
+                    "uuid": "753f158d-13f3-4f7c-937c-575e127d4d74"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 148.3511,
+                        "y": 85.0036
+                    },
+                    "uuid": "79d677c8-af2c-4d37-b937-ab6b05946a48"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C45",
+                    "pos": {
+                        "x": 155.7011,
+                        "y": 122.1036
+                    },
+                    "uuid": "7f7bd2c4-8fa6-45bd-bbec-1bd7026dd20f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 146.3511,
+                        "y": 88.0036
+                    },
+                    "uuid": "83e10208-564a-4f9f-99f1-adc3984013e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 121.5011,
+                        "y": 88.0036
+                    },
+                    "uuid": "8489d142-f7cb-4639-b33c-c7193505c8be"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 146.0011,
+                        "y": 114.2036
+                    },
+                    "uuid": "84d1be26-2bee-4228-a03a-f9ca359f96fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 149.5011,
+                        "y": 109.0036
+                    },
+                    "uuid": "87eac5eb-fb5d-45b1-b6b6-444f8f1da996"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 158.8011,
+                        "y": 121.4036
+                    },
+                    "uuid": "886188ca-e2e6-4ee0-a60a-4fcdb6ac213f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 131.6011,
+                        "y": 99.6036
+                    },
+                    "uuid": "897fe797-6027-42b4-b371-88d4fdf46a39"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R35",
+                    "pos": {
+                        "x": 163.5011,
+                        "y": 134.0036
+                    },
+                    "uuid": "9588b385-57eb-4bcf-9ed8-75e8b17bb942"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint L2",
+                    "pos": {
+                        "x": 142.0011,
+                        "y": 109.0036
+                    },
+                    "uuid": "98735194-1e76-42b4-8682-ef46a8c08aa8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R16",
+                    "pos": {
+                        "x": 154.0011,
+                        "y": 89.6536
+                    },
+                    "uuid": "9e195c8a-699f-46ec-91ad-3f44e0a6f54f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R25",
+                    "pos": {
+                        "x": 123.8011,
+                        "y": 114.6036
+                    },
+                    "uuid": "9ff8aaf7-9471-493e-ae33-8036ef772f9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 172.0011,
+                        "y": 120.5036
+                    },
+                    "uuid": "a3b475be-ab6c-47b0-8338-74bee6fca661"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R34",
+                    "pos": {
+                        "x": 162.6011,
+                        "y": 129.7036
+                    },
+                    "uuid": "a9820b26-1f37-46c3-9df7-b5fc83419732"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C43",
+                    "pos": {
+                        "x": 172.0011,
+                        "y": 124.0036
+                    },
+                    "uuid": "b58b0a63-d723-4da0-bb3f-3fe8c3486eec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R28",
+                    "pos": {
+                        "x": 157.7011,
+                        "y": 113.4536
+                    },
+                    "uuid": "b759aa76-3047-4591-8fc0-f05754524dad"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 138.2011,
+                        "y": 91.6036
+                    },
+                    "uuid": "b7dd14c1-5ba8-4685-8af9-c0ccc6372727"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 143.5011,
+                        "y": 100.1036
+                    },
+                    "uuid": "b7f87fa3-4219-4ac3-9254-5fd7f0f82ff1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R33",
+                    "pos": {
+                        "x": 169.5011,
+                        "y": 114.5036
+                    },
+                    "uuid": "bb80ea3a-c83b-4a85-9cbc-98d0ec45b4d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R26",
+                    "pos": {
+                        "x": 154.0011,
+                        "y": 110.6536
+                    },
+                    "uuid": "bd3a0433-c2ca-4432-b390-2943a37a149e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 154.0011,
+                        "y": 92.4536
+                    },
+                    "uuid": "bf15df04-4431-44eb-9820-a61c4312129b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 138.2011,
+                        "y": 105.4036
+                    },
+                    "uuid": "da03d113-462b-419a-8f81-be2f0de6bf4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C23",
+                    "pos": {
+                        "x": 148.3511,
+                        "y": 106.0036
+                    },
+                    "uuid": "e0ddce04-90b9-4a06-b447-ed040c51a6d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 163.7011,
+                        "y": 96.2036
+                    },
+                    "uuid": "e2e4dd91-f2ae-40be-afdf-682ecba28645"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R24",
+                    "pos": {
+                        "x": 135.3011,
+                        "y": 104.3036
+                    },
+                    "uuid": "e498027d-68f9-4113-84e4-256904035a16"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 130.9011,
+                        "y": 90.5536
+                    },
+                    "uuid": "e747949a-b038-4241-8af4-5f88df6aaa5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 160.6011,
+                        "y": 127.3036
+                    },
+                    "uuid": "ec7969d9-3693-40db-ab63-d0a630dccd5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint RS3",
+                    "pos": {
+                        "x": 136.4011,
+                        "y": 109.0036
+                    },
+                    "uuid": "eeb1acc1-0858-4f28-986f-880d6d8349f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 123.8011,
+                        "y": 93.6036
+                    },
+                    "uuid": "f806f0f4-6221-45cd-8988-336340ab5d66"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PDU-A'.",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 146.3511,
+                        "y": 109.0036
+                    },
+                    "uuid": "fc95d161-7338-4073-81f0-7119b514995a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}
