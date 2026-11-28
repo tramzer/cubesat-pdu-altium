@@ -1,0 +1,15 @@
+name: Build and check telemetry
+on: [push, pull_request]
+jobs:
+  firmware:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install AVR tools
+        run: sudo apt-get update && sudo apt-get install -y gcc-avr avr-libc binutils-avr
+      - name: Build for ATmega328P
+        run: make -B -C firmware
+      - name: Check sensor conversions and host protocol
+        run: |
+          cc -Wall -Wextra -Werror firmware/frame.c firmware/test_frame.c -o /tmp/test-frame
+          python3 tools/test_protocol.py "$(/tmp/test-frame)"

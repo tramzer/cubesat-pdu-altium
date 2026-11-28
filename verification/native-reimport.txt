@@ -1,0 +1,4 @@
+PASS: 56 components, 183 schematic-to-PCB pins, model origins, orientations and four mounting holes
+PASS: 544 native tracks/vias match the independently checked routing
+Model rotation examples [('J1', [-0.0, -0.0, 0.0]), ('C1', [-0.0, -0.0, 0.0]), ('J2', [-0.0, -0.0, 0.0]), ('U5', [-0.0, -0.0, 0.0])]
+Routing length summaries: {"V33": {"length_mm": 209.047, "segments": 86, "vias": 4}, "K5": {"length_mm": 35.376, "segments": 5, "vias": 2}, "FB5": {"length_mm": 5.327, "segments": 3, "vias": 0}, "FB33": {"length_mm": 5.327, "segments": 3, "vias": 0}}

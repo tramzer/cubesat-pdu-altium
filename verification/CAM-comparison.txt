@@ -1,0 +1,14 @@
+CAM regenerated from the final Altium-saved PDU-A.PcbDoc on 2026-11-27.
+Final mask-stack addition preserved copper and drill geometry. The telemetry legend was completed.
+
+PDU-A-3V3 and GND.g2: updated for routing cleanup versus the prior release
+PDU-A-Bottom Layer.gbl: updated for routing cleanup versus the prior release
+PDU-A-Bottom Solder.gbs: geometry unchanged versus the prior release
+PDU-A-Edge_Cuts.gm1: geometry unchanged versus the prior release
+PDU-A-GND reference.g1: updated for routing cleanup versus the prior release
+PDU-A-NPTH.drl: geometry unchanged versus the prior release
+PDU-A-PTH.drl: updated for routing cleanup versus the prior release
+PDU-A-Top Layer.gtl: updated for routing cleanup versus the prior release
+PDU-A-Top Overlay.gto: telemetry caption completed versus the prior release
+PDU-A-Top Paste.gtp: geometry unchanged versus the prior release
+PDU-A-Top Solder.gts: geometry unchanged versus the prior release

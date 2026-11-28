@@ -1,0 +1,33 @@
+PDU-A Rev A | release software checks | 2026-11-27
+
+Compiler: avr-gcc 7.3.0, AVR Libc
+Target: ATmega328P, F_CPU=8000000UL
+Build completed with exit code 0 and no diagnostics using:
+avr-gcc -mmcu=atmega328p -DF_CPU=8000000UL -Os -std=gnu11 -Wall -Wextra -Werror -ffunction-sections -fdata-sections -Wl,--gc-sections -o pdu.elf main.c frame.c local_bus.c
+avr-objcopy -O ihex -R .eeprom pdu.elf pdu.hex
+
+avr-size:
+   text	   data	    bss	    dec	    hex	filename
+   2628	      2	    126	   2756	    ac4	pdu.elf
+
+Flash usage (text + initialized data): 2630 of 32768 bytes
+Static RAM usage (data + BSS): 128 of 2048 bytes; stack is additional.
+Released Intel HEX is byte-identical to the checked build.
+SHA-256 pdu.hex: 91b4a86104ea30fc64f98aacbb4dc53526b4636753fccc5ec78a152448002a5c
+
+Host compiler check: gcc -std=c11 -Wall -Wextra -Werror frame.c test_frame.c -o test-frame
+Host-native test executable completed with exit code 0.
+Assertions covered CRC-16/CCITT-FALSE "123456789" -> 29B1,
+positive/negative/end-range current counts, voltage masking and signed temperature rounding.
+Encoded test frame:
+5044011e03002a00000068100000e02e36018813a401e00c56018ffd273e
+
+Python decoder regression completed with exit code 0:
+C/host round trip, signed values, validity flags, length, signature and CRC checks passed
+
+Decoded synthetic values: sequence 42, trigger 4200 ms, flags 3;
+12000 mV / 310 mA, 5000 mV / 420 mA, 3296 mV / 342 mA, -6.25 degC.
+
+The firmware has not been flashed or exercised on physical hardware.
+10 Hz acquisition, private sensor transfers, watchdog/brownout behavior and
+simultaneous host bus service require the documented hardware acceptance tests.

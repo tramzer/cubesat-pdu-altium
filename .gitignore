@@ -1,0 +1,15 @@
+__pycache__/
+build/
+*.pyc
+*.elf
+*.o
+*.PrjPcbStructure
+*.PrjPcbVariants
+*.PrjPcbPreview
+History/
+Project Outputs*/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+.DS_Store
+Thumbs.db
